@@ -1,4 +1,4 @@
-# 2018-04-02 17:53 -- In which
+# 2018-04-02 17:53 -- In which I set down the lay of the land and think about title, references, and what's needed
 
 So I have officially started this project gently over the last couple of days, gathering my strength after the kind-of-disappointment around _Tanks!?_, a game I think was very interesting but perhaps only to me.
 
