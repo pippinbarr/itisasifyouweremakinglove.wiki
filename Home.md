@@ -1,1 +1,3 @@
+# Pages
+
 - [[Design Journal]]
