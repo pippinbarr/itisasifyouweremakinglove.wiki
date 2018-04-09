@@ -27,3 +27,77 @@ Some of it can be done by explaining the speculative situation: a future in whic
 But then also there are modes of feedback that are important in order to register the pleasure of giving pleasure: you need to register that pleasure is being received in order to enjoy it. I want that pleasure to somehow seem _technological_ but not so technological that it is utterly alien. And not so human that I'm just recreating _Sepe's Cumshot_ with a slider, having it ejaculate all over the screen or something.
 
 So that is the current state of consideration. More news as the situation develops.
+
+---
+
+# 2018-04-09 14:15, Monday -- On CART415 discussion, input parameters, failure, Sepe's Cumshot, game flow
+
+## Feedback from CART415
+
+I presented the basic idea of the game to the class today including the current small set of CSS animations that can be triggered to indicate feedback, and they gave some insightful/helpful feedback:
+
+- Modem sound as a kind of machine noise that could be thought of in this context
+- Procedural audio connected to the actual motion (user and pulsing etc) in order to create something that feels like a physical connection
+- Space Team as a reference point, multiple UI forms (though may lean a bit far toward comedy)
+- Other UI elements (could be thought of as an acknowledgment of a diversity of bodies)
+- Slider itself changing form (perhaps becoming distorted, wavy, etc.)
+- Consent as something that of course needs to continue to be thought about moving forward
+- Actually creating some of that discomfort about the underlying LACK of pleasure for the computer (reference to Blade Runner 2046 sex scene)
+- Programming as a form of giving pleasure? (This would clearly be a completely different kind of game, but an interesting point of view)
+- How to represent loss of control at a moment of climax? (0s and 1s flying around?)
+
+## What are the input parameters?
+
+One starting point when thinking about how this game will be played is to think about the player's activity. What can the player _do_ with the slider and how can that be detected and transformed into information that I can interpret?
+
+- Sliding
+  - _Rate and range_ - suggests that the slider can want a stroke between specific limits (0-10, 2-4, etc.) where each movement within the range should be completed in a time range (slow, medium, fast - or "slower", "faster"). That would allow a base instruction of "Move between 2 and 4" or "Stay on 8" and then additional instructions while you're doing it of speed up and down.
+- Caressing?
+  - Could you ask them to just brush the mouse over the slider without sliding? Over the handle? Or is that sufficiently foreign that it doesn't make sense (and also doesn't work with mobile)
+  - Could caress the background/screen area instead - click and drag or touch... but how do you communicate that sort of thing?
+
+## On failure?
+
+It came up when talking to the class - should it be possible to do poorly such that the computer is turned _off_? Or even shuts you down? On the one hand this is a better representation of sex, on the other hand it's maybe not a good fit with the idea of it being something that is ultimately meant to satisfy a human? On the other other hand, it's also true that such possibilities and experiences are part of what makes sex sexy? It's not quite so interesting/thrilling if you know it's going to work every time? On the other, other, other hand, I don't think Sepe's Cumshot goes that?
+
+... goes to check ...
+
+# On Sepe's Cumshot
+
+Given this is a core reference, how does it work?
+
+- You wave your cursor over his penis
+- He goes through "stages" and you're instructed that if it's difficult getting to the next stage you should try to go faster
+- He talks to you about how good he feels, which is important
+- He pulses
+- His penis animates (flaccid to erect, waving around a bit, gets bigger)
+- He flexes his arm, self-admiration
+- Tells you to go faster
+- Falls off his chair, double flex, "don't stop"
+- Totally amazing pure white pixel ejaculation, zooms in on his balls, cuts to white with just your hand
+
+That is a weird game.  Notably, though, you can't "fail" with him - he remains in his current state of arousal no matter what. Which _does_ make him seem more like a thing than a partner, and makes me wonder if most of the erotic nature of things is to do more with the 'realism' and animation rather than the system of interaction.
+
+In which case my work will probably need to be at least a little more sophisticated? And raises the question of whether the slider should have a mood, for example, such that sometimes it's not interested (and therefore perhaps has no handle on it so you can't actually interact - no means no), and that it's possible for you to revert back to zero arousal if you just leave it along or constantly don't do what it's asking you to do?
+
+And does that end up meaning that the ideas around consent etc. become more problematic?
+
+# Game flow
+
+- Game starts, it's the slider on a screen and nothing else
+- An instruction pops up asking for movement in a specific range (2-4) say
+- Once you're doing that, you get some acknowledgment of the right area ("Yes.") and then possible additional instructions on speed ("Slow down", "Faster"). (arousal++)
+- If you do nothing or something wrong, you get told: "No, not there" or maybe even "Higher" or "lower" depending on where their movements are. (arousal--)
+- As arousal level goes up, we can cue some indications of success/arousal in stages (as per Sepe), so vibration, waggling, pulsing, audible 'breathing' (rhythmic white nose with a ramp etc.?), maybe a tone as well on top of that (sine or something, frequency tuned to your movement, but also climbing in pitch), maybe musical notes on the different pips as you pass them? (might be a distraction), eventually background colour shifts
+- As arousal level goes down, we can remove these cues - perhaps they can be randomly collected up rather than obvious sequences? Can also tune the amount of effects (e.g. vibration rate and distance, breathing volume, pitch, rate, ramp and punch etc.)
+- At some point, if you're successful/keep following instructions, there is some kind of climactic moment (might be an opportunity to have "multiple endings" here as a funny game reference thing?) - fade to white, slider flies apart in all directions, shaking increases until the slider just vanishes, or a gradual return to calm (maybe asking you to continue gently rather than just watch a performance of orgasm?), sound crescendo (modem sound? connecting... ha ha), ... etc. These could be endings you could discover (could even explicitly list this as part of the experience - 1 of 5 endings reached to get people coming back for more - although that may not make sense in terms of the speculative aspect where you would be using it specifically as a tool...)
+
+# Interpreting input
+
+If the user is moving the mouse up and down we can check at each moment whether they're in acceptable range of the top or bottom of the range desired (or possible if the idea is to remain still then just in range of that) - should be some basic error range.
+
+So basically you can hit a desired point on the range, then start a timer, then check the time taken to reach the other point (becomes the target), and compare that against some desired rate (with room for error). So you basically need to know: top, bottom, time in order to be able to judge successful sliding. If top and bottom are the same and time in 0 then that can reflect leaving the slider in position. Could also have a "don't touch" mode where you can make sure the slider isn't active at all (not even clicked down on).
+
+With those basic element you can then ask for different ranges and rates in order to determine the success of the player. Maybe also need some kind of amount of time for them to strike the right rhythm before you declare something a failure (i.e. you don't check up on them for some set amount of time after introducing the new parameters).
+
+Doesn't actually sound like it needs to be especially complex? Ha ha, famous last words.
