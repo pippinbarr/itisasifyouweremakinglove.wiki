@@ -1,3 +1,11 @@
+# 2017? -- In the beginning
+
+Here is the original game idea from my Things Game Ideas list.
+
+![](images/original-game-idea-in-things.png)
+
+---
+
 # 2018-03-24 -- In which a bunch of early design notes from the iPad
 
 ![](images/2018-03-24-notes.png)
