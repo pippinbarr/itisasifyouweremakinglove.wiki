@@ -2,9 +2,13 @@
 
 ![](images/2018-03-24-notes.png)
 
+---
+
 # 2018-03-30 -- In which some more design notes from the iPad
 
 ![](images/2018-03-30-notes.png)
+
+---
 
 # 2018-04-02 17:53 -- In which I set down the lay of the land and think about title, references, and what's needed
 
@@ -109,3 +113,52 @@ So basically you can hit a desired point on the range, then start a timer, then 
 With those basic element you can then ask for different ranges and rates in order to determine the success of the player. Maybe also need some kind of amount of time for them to strike the right rhythm before you declare something a failure (i.e. you don't check up on them for some set amount of time after introducing the new parameters).
 
 Doesn't actually sound like it needs to be especially complex? Ha ha, famous last words.
+
+---
+
+# 2018-04-12 11:52, Thursday -- On speech, expressive interactions, and what's next
+
+## Speech, Speech
+
+In the bath last night I was thinking about other ways of engaging in an erotic way with the UI and recalled that I'm constantly talking to my DART450 class about the power of sound and particularly the power of speech. Saying words feels, I think, like a way of taking ownership of them and engaging in their context more fully that, for instance, moving a mouse, clicking a button, etc.
+
+So, it occurred to me to include voice input in the game as a kind of 'dirty talk' between the user and the game, to pull them into it more. As with the rest of the design I wouldn't this to be directly about sex in any way, so then there's a question of what you would say in this context, and I think it would be things like
+
+- "Confirm"
+- "Activate"
+- "Acknowledge"
+- "Yes"
+- "Enter"
+- "Complete"
+- "Finish"
+- "Save"
+- "Zoom"
+- "Search"
+- "Find"
+- "Select"
+- "Show"
+- "Paste"
+- "Start"
+- "New"
+- "Add"
+- "Success"
+- "Continue"
+- "OK"
+
+And perhaps more. That is, kind of positive, active words (verbs?) that reflect successful interactions with a computer.
+
+The next question would be how to ask the player to say these words as part of the interaction. One option is that the system literally just asks them to "Say 'Start' to me" for example. Another option is that the computer asks them sometime to "Say something" and the list of accepted words is provide in some interface element on the screen such that you can learn the kinds of things it likes to hear?
+
+I suspect the former is going to be clearer and simpler and has a much more direct connection in terms of 'getting it right'. The latter is kind of nice because it's more creative/expressive to choose the words you want to say. Maybe you can combine by having it giving you options? "Say 'Start', 'Success', or 'Save' to me". Then you still choose which has an erotic quality - agency.
+
+## Expressive interactions
+
+Much of the game right now is based around the computer telling you precisely what to do (and how to do it), and I wonder whether there's a missed opportunity there. Sepe's Cumshot would have been more interesting if sometimes you went slow and that was more pleasurable for him than fast, for instance. This game can ask you to go slower or faster, but there's a difference between that and _choosing_ to go slower because part of the erotic nature of things is the lack of control your partner might have, or rather the idea of giving up control and experiencing a thrill _because_ of that. Maybe there can be a general "move the thing" implied, some requests made, but also freedom to just keep moving, to stop sometimes, to go slower or faster. This would be kind of nice, and it's still okay if the thing more or less inexorably moves toward a climax except, I guess, in the total absence of interaction.
+
+# What's next?
+
+- It feels like a super vital thing to get going is better sound. Sound can even be the major form of output really, with a little bit of extra trembling etc.
+- It would make sense to actually create a basic arousal idea with desired ranges to just experience how that feels, then add in the idea of a rate as well.
+- Test the annyang feeling.
+
+Bam.
