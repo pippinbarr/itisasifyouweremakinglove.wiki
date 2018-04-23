@@ -2,3 +2,4 @@
 
 - [[To Do]]
 - [[Design Journal]]
+- [[Manifesto]]

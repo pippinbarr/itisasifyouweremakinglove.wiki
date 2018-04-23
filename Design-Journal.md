@@ -170,3 +170,31 @@ Much of the game right now is based around the computer telling you precisely wh
 - Test the annyang feeling.
 
 Bam.
+
+---
+
+# 2018-04-23 14:21, Monday -- Where are we? / Stick Shift
+
+## Where are we?
+
+It's been almost two weeks since I found the time to work on this project thanks to: life. On the other hand I did have a chance to run it by colleague and feature Miguel Sicart over the weekend, and ended up getting to see Robert Yang present on sex games and in part specifically on his game Stick Shift which is an incredibly obvious reference that I should have already included in my discussion here. In fact it shook my confidence that it's even worth making this game, but more on that shortly.
+
+Overall the state of the game is that I need to just add things to it, notable the arousal concept, feedback on arousal, and the use of annyang. Question: annyang versus SFX and interference? Headphones only game for that reason? Perhaps so. That would also allow for responsive voice without colliding with annyang as well.
+
+I think my current state of mind is that... well, it's still a worthwhile game to make... and I really just need to find a space of time to make it and release it and move ahead with other ideas. It's not valuable to be precious about it. Har har.
+
+## Stick Shift by Robert Yang
+
+So, Stick Shift is Robert's car-masturbation game. As he said recently as a symposium we invited him to: "If your car was gay, and you could have sex with your car, what would that look like?" Brilliant speculative question, and not unlike the question I'm asking with this current game - but still different. For one thing it positions the car as deriving true pleasure, I think? That it's a genuine partner in the experience. Whereas I'm interested in maintaining the awkwardness/strangeness of the user-interface ultimately still being a user-oriented thing - it doesn't feel pleasure and only shows enough pleasure to increase the sensation for the player/user of giving pleasure. (Naturally this is true at a particular layer of reading Robert's game too, but not - I think? - within the narrative framing of the game's world at least.)
+
+So I think that specific idea of _relating_ differently to the UI makes a difference. I also think the sheer minimalism involved is an important distinction. Robert still had to ask related questions: how do you pleasure a car? (Answer: stroking the gear stick, shifting gears) How does the car express pleasure? (Answer: RPMs, engine noise, ...). Etc.
+
+One important realisation I had about this in the bath (I'm forever writing about insights in the bath, and I apologise to anyone who feels like I'm leading them to visualise that, it's not my intent - it's just a reporting of context) is that you shouldn't not make a "technology masturbation game" just because there's already one "on the market". This was partly Robert's point in his talk: the world needs more Gay Sex games, it needs more sex (other than gross porn) games. Why stop at one? And importantly, in making more than one with similar mechanics (this is true of Sepe's Cumshot too) we're actively examining that mechanic, thinking it through. A "stroking" mechanic is a worthwhile thing to engage with more than once! If shooting can be examined a billion times by games, surely a little bit more masturbation won't hurt.
+
+(I should probably post some version of this argument on my website.)
+
+Okay. Okay.
+
+(Also while I'm writing this let me note that I wonder if there are some possible forms for process writing that might useful in here - notably a task of writing about the current project's design in relation to highly related/similar other projects as a way to fight out how they are distinct ideally.
+
+(Also I'm reminded by Robert's discussion at the symposium of his artist's statement process and the relationship to the Manifesto idea I've produced in the past. Doesn't really matter what you call it obviously, but does matter that you write it. I should write one now. I will.)
