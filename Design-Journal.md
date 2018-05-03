@@ -198,3 +198,17 @@ Okay. Okay.
 (Also while I'm writing this let me note that I wonder if there are some possible forms for process writing that might useful in here - notably a task of writing about the current project's design in relation to highly related/similar other projects as a way to fight out how they are distinct ideally.
 
 (Also I'm reminded by Robert's discussion at the symposium of his artist's statement process and the relationship to the Manifesto idea I've produced in the past. Doesn't really matter what you call it obviously, but does matter that you write it. I should write one now. I will.)
+
+# 2018-05-03 14:52, Thursday -- Honestly, I'm going to get back to this
+
+Now that the semester is over and the Games as Research symposium is over and A MAZE is over and although I have things in the future too... I intend to just settle down and finish this game. Perhaps I will read this entry in two months and think, ha! Yeah right. But hopefully not. It's becoming important to just finish it regardless of whether it is a heartbreaking work of staggering genius or not. Let's face, it isn't. But I still think the idea is strong and interesting.
+
+One thing just to briefly say is: there's definitely something to think about with this project (and any other) in terms of the emotional resonance (or lack therein) of just looking at your current prototype situation. There's some kind of problem with the way the prototype looks such that whenever I return to this project I feel deeply uninspired by it... something it wrong with it. What is wrong with it? It's important because there's of course an emotional component to all this - you have to want to do what you're doing, and a big part of that is looking at its current state and being inspired to continue.
+
+I wonder if it's actually just too clean looking? Is this a situation where I need to reference another style again? Should I be returning to the idea of the Win95 styling of It is as if you were doing work? It makes them a nice pairing for one thing, feels more dehumanising but with a lighter touch than total minimalism. There's no reason for this thing to look 'stylish'... perhaps that's the issue... it needs to say "user interface" not actually be a slick user interface. I will try putting in the win95 styling from the previous game then. Surprised I haven't thought of it earlier. Would look especially eerie on a cellphone?
+
+Also: annyang doesn't work on iOS (it does work apparently on Android + Chrome). Also: annyang doesn't work in Safari etc. Basically it would be a major limiting factor, and so something to put in at the end if at all - need to focus on the core experience. ResponsiveVoice will still work though.
+
+Sound is really important.
+
+I should try to write another manifesto attempt. Get my eye in. Then change over that style file of mine.
