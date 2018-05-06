@@ -212,3 +212,19 @@ Also: annyang doesn't work on iOS (it does work apparently on Android + Chrome).
 Sound is really important.
 
 I should try to write another manifesto attempt. Get my eye in. Then change over that style file of mine.
+
+---
+
+# 2018-05-06 18:39, Sunday -- Windows 95
+
+I changed over the style file and also redid the styling of the pips to look more Windows-y. At that point it also somehow seemed to make more sense to have the slider click to different settings rather than slide smoothly among them, so I also reinstated that (default) behaviour. So it's quite a different slider at this point, feels different, looks different.
+
+I'm starting to think it should be inside a little application window (as in I just thought of that exactly now). Basically an emerging design guideline that's extending from the Windows 95 reskin is around the application-iness of the experience. I'm once again going from something that imagined as smooth and futuristic toward something that's more awkward and chunky. Why? There's the comedy value going on in there, and there's the desire to have it fit with the previous game - is it an actually appropriate move? I guess there's a sense in which the win95 UI look kind of feels more "authentic" in some way? It grounds the interface with a personality and a vibe that it wouldn't have had. In fact if you think about it that way, you could also have different skins which would be like different partners - you'd have the very awkward slider that clicks between settings and the smooth future-slider, and so on. The round knob and the square knob. And so forth. The skeuomorphic slider, the minimalist flat slider, the 3D slider. And so forth.
+
+So as always this kind of actual attention to the visual (and interactive) aesthetic is generative and positive.
+
+It also pushes me to re-question the ideas around outputs and indicators. I'd been assuming the slider would express its pleasure via more anthropomorphic things like vibration, pulsation, etc. But with the windows95 version it's much less clear that makes sense. Maybe there's still a possibility of shaking? But I'm suddenly more inclined toward other forms: a progress bar that could show current intensity of pleasure? Or "progress to organism"? (Completion. The happy ending.) Other read-outs? Sounds might need to again draw from the windows system sound set? How can they then be made sexy? Repetition, out of control at the end. Still like the idea of breathing in there somehow. Dialog boxes make a lot of sense (but are a problem on mobile). (How much sense does mobile end up making anyway if we're going for this aesthetic?) Even then you could have single dialog boxes. "That feels so good." "Okay, got it". Ha ha.
+
+Okay well it seems kind of like this is going to make my job easier?
+
+I think it's plausible to go back into it and implement some of these ideas more simply and see what happens. Uh huh!
