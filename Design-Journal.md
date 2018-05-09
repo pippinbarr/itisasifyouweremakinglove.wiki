@@ -228,3 +228,44 @@ It also pushes me to re-question the ideas around outputs and indicators. I'd be
 Okay well it seems kind of like this is going to make my job easier?
 
 I think it's plausible to go back into it and implement some of these ideas more simply and see what happens. Uh huh!
+
+---
+
+# Wednesday, 9 May 2018, 09:48 -- Feedback and input in a Windows 95 setting
+
+I wrote the following notes in my notebook yesterday at Myriad in the afternoon. There aren't really any diagrams/drawings of notes so I'm just going to type them up in order to include them.
+
+## Let's rethink feedback?
+
+- In the win95 context I'm not so sure the same kinds of animation effects make sense...
+
+- _Sound_ - makes sense to use the classic windows sound palette - could maybe glitch/play with them a bit for interesting effects. Live would be amazing, but perhaps more likely just prerendered files. Cumulative sound, cacophony, layered sound, repetition, stuttering, jumping.
+
+- _Voice_ - I like the idea of using Responsive Voice in the project - the UK English Male voice has a _sort of_ sexiness to it? He sounds saucy to me anyway. "I love it when you x" comes out really well. Maybe the voice can be kind of 'explicit' in its language: "caress my menu bar", "highlight my instructions". It could start out just narrating the texts on screen but over time perhaps become detached from them and say other things to create something a little more uncanny, a suggestion of being out of control/urgent? Interrupting itself? Also fun to get it to say "sounds" like "mmmmmm" and "aaaaahhhhh" etc.
+
+- _Dialogs_ - textual feedback but also image feedback plausibly? Kind of weird because it appears over the top of the actual slider. Especially weird on mobile so I'd have to check out the effect of it. I think it's valuable. Perhaps animated gifs could be exhilarating - again perhaps later in the piece...
+
+- _Other UI_ - there's the obvious "instructions" panel that needs to be represented, the idea of having the whole app be in a window anyway, and perhaps even returning to the idea of a progress bar... it could tremble between values sometimes to represent being on the verge. Or it may naturally do that anyway. Gives you a sense of whether what you're doing works, which is good.
+
+(I note that this is a pretty limited palette of outputs, but maybe that's actually fine/good.)
+
+## Input? Anyone?
+
+- Just sliding the slider on mobile feels surprisingly good
+
+- Feels noticeably different to do long versus short strokes, and transitioning between those smoothly feels like something. Important to evoke this.
+
+- The idea of 'set me to 4 and don't touch until I tell you' or something along those lines. The idea of NOT inputting being an erotic act (as it is in human sex too)
+
+- Maybe a free-style version where you're not getting instructions? Or perhaps it starts free-style and reacts and you read the reactions to do 'better'? There's erotic value in not being told what to do but rather exploring the different possibilities. And there's erotic values in reading your partner. The only thing is wanting to avoid it being too obtuse. But still "that feels so good", "slow down a little", "longer strokes please", etc. Hot stuff.
+
+- What could the underlying pleasure algorithm take into account?
+  - Speed (strokes per second/minute? You could even include this in the UI, your current rate, heh)
+  - Length of stroke (from where to where, or full bar, top mid bottom thirds, top half, bottom half)
+  - Locations (where on the bar)
+  - Nothing
+  - Other interactions? Stroking the menu bar? Highlighting the text?
+
+- Can you get it wrong? Seems like that's probably important. If it wants, say, lower half of the bar it should allow +/- 1 in terms of going too far, but more than that starts to multiple discomfort/lack of excitement.
+
+- You could ask for specific speed in strokes/second, or alternatively a speed or a relative speed (slower, faster). These things could even be explained in an informational panel (which I need anyway), as a way of learning about your partner...
