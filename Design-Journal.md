@@ -212,3 +212,33 @@ Also: annyang doesn't work on iOS (it does work apparently on Android + Chrome).
 Sound is really important.
 
 I should try to write another manifesto attempt. Get my eye in. Then change over that style file of mine.
+
+---
+
+# Monday, 4 June 2018, 7:33AM
+
+I'm now back from a bunch of travel (Yellowknife workshop, wedding in Teano) and also back from diverting to a completely different game ([_b r 1_](https://www.pippinbarr.com/games/2018/05/23/b-r-1.html)). Obviously this _Love_ game of mine has been suffering from a lack of, well, love and attention. It's probably worth asking why...
+
+Why?
+
+The 'easy' answer is that I don't understand it well enough and that I'm being held back from finishing it/making progress because I don't have sufficient clarity about what it is, what it does, what it's for. Another 'easy' answer would be that I don't like it, it's not interesting to me, I don't _feel_ it any more.
+
+Given that people still laugh when I explain the basic concept of the game to them, I think the idea does have merit to it. I think there's an element here where I know what the basic thing it (masturbate a slider) but I've maaaaaybe been overcomplicating how that should work. In particular I've frequently lost myself in questioning what the underlying 'AI' should be like, or how I'm going to detect subtle forms of pleasure-giving and so on.
+
+BUT why should it be subtle?
+
+Consider (and I may have already written this), that the narrative/speculative positioning here is complex but offers an easy answer. This is a game that exists to facilitate humans in feeling like they're giving pleasure to someone/something. One answer to this is that therefore the pleasure-giving should recreate the complexities and subtleties of real love-making, in order to seem more authentic. BUT in a sense that's a hindrance if what you want is just that erotic thrill of pleasuring - it's not necessarily the _difficulty_ of giving pleasure that makes it pleasurable to do so (or not only that). It's the _fact_ of the pleasure given. As such the game can certainly make it fairly easy/straightforward/non-oblique as to how to give pleasure (set me to 2, set me to 4 set me to 2 set me to 4...) and what becomes more important, maybe, is the _reaction_ of the interface... proving that you are, indeed, successfully pleasuring it (through dialogs, sounds, perhaps other visual effects).
+
+FURTHER, it's not the case either that this project requires subtlety and complexity because it's a complicated idea - it's not that complicated as an idea, so why make the interface to it complicated? I specifically _don't want to hold back the player_ in the non-speculative sense, in their not-roleplaying-capacity from 'getting it'.
+
+So in brief I suppose I'm trying to give myself permission to _massively simplify_ the way I'm thinking about this game. I think the shift to the Windows 95-esque aesthetic helps with that (it doesn't look particularly capable of complexity or subtlety). I think I need to radically simplify how pleasure works...
+
+I think just desired settings that are reported such that they create a specific kind of motion. I think an idea of speed makes sense because that's highly erotic. I think a purely cumulative pleasure idea makes sense too - there can be pleasure and neutrality, rather than pleasure and anti-pleasure... etc.
+
+With those guidelines, can I then finish the game this week? Tomorrow? If I work hard and honestly? I can try.
+
+SO the objective is to return with a far simpler idea of pleasure. It builds up, it doesn't decline. It goes up when you set the correct setting, it cares about how fast you move the slider (within reasonably large margins of error let's say). It consistently oscillates between two settings for an appreciable amount of time, then shifts its range, so you can get a rhythm going. It has dialog feedback (which interrupts the act) and voice feedback. But no voice input as that's a) too high-tech and b) unnessecary and kind of too intimate? Implying too much sophistication of response.
+
+Ending could literally just be a dialog box and repeated beeps. Har har.
+
+OKAY. OKAY BUD. OKAY.
