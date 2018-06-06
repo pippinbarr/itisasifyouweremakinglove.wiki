@@ -340,3 +340,41 @@ I'm sure there are other decisions yet to be made, but I kind of feel like this 
 - Add random/situational phrases to pop up in the text panel
 
 I think if you do all that you'll be doing well.
+
+---
+
+# Wednesday, 6 June 2018, 16:37PM
+
+I've now implemented a pretty substantial amount of this stuff with just the last three in that list above to go in some sense. Made some other design decisions along the way, such as ending up splitting the UI into the slider, input instruction text area, output text area (for feedback), and the progress bar. Also added modal dialogs that can be used to require text entry which is pretty fun.
+
+As I was working (and while talking to Jonathan after lunch today) the whole sound thing came back up. So there's that question of how sound can play into this as it'll make a pretty substantial difference to the whole experience. There's a pretty limited palette of sounds to work with but they can no doubt be expressive. Looking at the set I downloaded we have
+
+- _chimes_ - which I used for a dialog opening, has an upbeat 'something happened' effect. Given I'm kind of using the same universe, this could be used when the modal dialogs open, and plausibly even when the application starts. It makes me think the game could even start from a 'desktop' where you have to doubleclick/tap the icon to launch the application itself?
+- _chord_ - a kind of negative sound (not at all like the one from Work - perhaps I used a 98 sound instead?). Weird sound...
+- _ding_ - the classic something happened, short and sweet, high pitch
+- _tada_ - congratulatory horns kind of a sound
+- _the windows sound_ - a startup sound, ambient and chill (and apparently by Brian Eno)
+
+I'm struck by the fact these are very different to the sounds I used for Work. I'm going to download the 98 pack and check them... nope win98 sounds are fucking weird, too space-y. What about NT4... same as win95 with a couple of extras (ringing, logon, logoff). And then 3.1... pretty well the same as NT4 but fewer of them. Windows 2000... aha, these are the sounds I tended to use in Work... pretty nice range here.
+
+As I listen to the various sounds I'm mildly stumped about how they should actually feature in the game except for the fact I really do like the _fact_ of them being these awkward corporate sounds to be incorporated into this sex game.
+
+In terms of events that could be scored...
+
+- Program starts (obvious candidate for the startup sound)
+- Dialog opens (or app opens) (obvious candidate for the same 'dialog' sound as Work to maintain a consistency)
+- Incorrect dialog answer (obvious candidate for same 'no' sound as Work)
+- Correct dialog answer (obviously candidate for the same 'ding' sound as Work)
+- Slider to correct position (candidate for a ding as well)
+- Change of desired range (could be a place to use one of the other sounds) < tada could be good here? Like a 'leveling up'?
+- Change of progress bar (only if it's less 'continuous' I suppose?)
+- Change of feedback text (could be a place to use one of the other sounds unused...) < 'nofity' is good for this
+- Orgasm (candidate for some kind of insane mix of them all at one, looping?)
+
+Looked at this way I'd say I should just load up all the sounds, play them, and see how playing the game sounds at that point... would the dings become overwhelming for the slider? Maybe there's a softer sound like the 'start' sound which is a kind of click...
+
+Would have to think about sounds overlapping, could get ugly, but maybe that's rad?
+
+The logoff sound is pretty funny for when the window closes post orgasm? ir_inter seems like it could be good as building toward orgasm?
+
+So anyway, next up is just to populate the soundscape and see how it feels. Boom.
