@@ -301,3 +301,42 @@ SO the objective is to return with a far simpler idea of pleasure. It builds up,
 Ending could literally just be a dialog box and repeated beeps. Har har.
 
 OKAY. OKAY BUD. OKAY.
+
+---
+
+# Wednesday, 6 June 2018, 7:17AM
+
+Ha ha, hi. So I didn't work on the game at all yesterday, but I have now designated today as the Day of Love where I will work on it pretty much exclusively (other than a meeting with Jonathan about our game Chogue). As such, I'm trying to use my writing time in the morning to write about that game, and perhaps the best thing to do just now is to literally try to write down what I think I'm going to do today.
+
+- I think I want to change the UI so that the slider and associated UI elements appear inside a 'window' with the blue trim etc. I think that establishes it more firmly as an 'application' and gets further away from the streamlined look of just the slider on the page, which is now a holdover from when the interface was trying to look more neutral-contemporary or something. So the slider should be in a dialog box and the title of the box should be the title of the game (I suppose?). Importantly this should work for mobile.
+
+- I need to decide on the instructions. Currently they are in the form "slide between 0 and 3", but even simpler would be "set the slider to 0" and then "set the slider to 3" and then "set the slider to 0". A good thing about that is that it avoid the language implying the masturbation thing - you're just setting the slider to a sequence of numbers, but the _outcome_ of that sliding is masturbatory. However that language "Set the slider to 0" feels pretty awkward. It raises the question of whether the game should have an "I" involved in this. e.g. What if it's "Set me to 0", "Set me to 3"? That does personalise it and makes it more directly a 'relationship' (ala The Media Equation for instance), but therefore also drifts away from the implied neutrality of the win95 aesthetics?
+
+- Furthermore, where do the instructions go? If the dialog _is_ the application, then they need to be inside the dialog box. Just in a text panel I suppose? I can look at some win95 dialogs, let's see. So a text field is not impossible, though it implies you'd be able to edit it. But perhaps okay if it has a grey background. The user definitely needs somewhere to look to understand what to do, and it needs to suggest in its UI that its a text that changes rather than is static (which plain text with no accompanying UI would imply).
+
+- This raises a question about the kinds of instruction. There's the basic idea of what to set the slider to, but then I've also been thinking I want a speed element - so that the UI should be able to say "faster" or "slow down" or whatever in order to add a temporal element to the whole thing. Easy to track "time since last correct setting". But having multiple text panels feels really awkward? (This is of course the sort of thing I should draw in my notebook at some point soon.) I wonder whether I can indicate the "set me to x" idea in the slider UI itself by highlighting which one it "wants" at any given moment, and just save a single text panel for feedback which can include "faster" etc., but also just "that feels so good" and so on.
+
+- This put me into a brief reverie about a kind of text-input component (similar to the voice-input, but low tech I suppose) where you get a pop-up dialog "Tell me you love me" or something and you have to enter "I love you" to get some kind of bonus amount of sexiness. Maybe it could even be modal and only accept the correct entry "I love you" "I want you" "I need you". Awkward on mobile but I almost enjoy that about it, with the little keyboard coming up and interrupting everything?
+
+- This idea of a pop-up leads to the question of how to offer feedback to the player. Part of an option is a progress bar (to orgasm that for initial purposes could only ever go up, but if you wanted some kind fo complexity could conceivable drop a bit if you fuck up). Part of an option is sound (perhaps cumulative such that you start getting sounds eventually on each setting, and then continuously? They should be win95-esque sounds clearly). Part of it is perhaps that text panel for the faster/oh yeah/etc. I did think about voice originally, but I don't feel that fits. I similarly am not sure that any kind of motion in the UI will make sense because it doesn't match the style... clearly it could vibrate etc., but that may pull us out of the retro vibe?
+
+- Some kind of "stop" instruction is good I think, with no setting indication and the idea that you should just not touch for a couple of seconds.... perhaps especially when it's "close"? (You should _not_ be able to keep going and make it orgasm because that would be creepy, so I guess you let the person keep going, but there won't be any progress until they actually stop?)
+
+- So I guess the biggest unresolved question (beyond UI layout, which is important) revolves around popups and whether it makes sense visually to have further dialogs pop up over the top of an already existing dialog? Especially on mobile that could look really weird? But perhaps not perhaps it's fine? That's just something that has to be tested ultimately.
+
+- In terms of actual sexiness tracking and assuming we don't ever go down for now: just add some amount to overall arousal with each correct setting, if there's a speed request, then add a multiplier based on their pace (and obviously tell them if they're still too slow/fast). When the number reaches 1.0, that's the end of the game.
+
+- Speaking of the end of the game. My first approximation would just be a dialog that says thanks and then perhaps the game window just disappears and leaves you there? "Thanks for playing!"? Hah. Anyway, there are options there for different kinds of comedy I suppose, but one could also offer up a different emotional valence for the end possibly. Big question is how much of a song-and-dance there should be at the end - flashing colours? Shaking? etc. Like how do you indicate the computer's orgasm? Should it be human-like (at least metaphorically) or should it just be "process complete"? Will have to try both perhaps, or find my way to an answer through the rest of these decisions.
+
+I'm sure there are other decisions yet to be made, but I kind of feel like this is a lot of it. So for today:
+
+- Make the version with the slider in its own little window (test in mobile)
+- Add a text panel to indicate instruction modifiers and other phrases
+- Add a progress bar (need to think about how this is going to look)
+- Highlight the setting to slider to on the slider (try this over the version where it's in the panel)
+- Add a popup dialog with a text to type in and test on mobile (make it modal)
+- Add a basic ending (let's say just a dialog that says thanks for now)
+- Add the concept of speed as a multiplier (or anti-multiplier)
+- Add random/situational phrases to pop up in the text panel
+
+I think if you do all that you'll be doing well.
