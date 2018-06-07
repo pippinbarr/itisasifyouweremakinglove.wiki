@@ -1,9 +1,8 @@
 # To dos
 
-- Add a basic ending (let's say just a dialog that says thanks for now)
-- Check iOS audio triggering issues on actual device
-- Consider whether to add an application icon to load the game
 - Add radio/checkbox/button for toggling 'mood music' on and off
+- Add a basic ending (let's say just a dialog that says thanks for now)
+- Add proper attempt at arousal tracking
 - Add random/situational phrases to pop up in the text panel
 - Add the concept of speed as a multiplier (or anti-multiplier)
 
@@ -20,3 +19,5 @@
 - ~~Add a popup dialog with a text to type in and test on mobile (make it modal)~~
 - ~~Write a journal entry about sounds to figure out how they'll work~~
 - ~~Add sounds from Win 2000~~
+- ~~__INDEED YOU NEED AN EVENT TO TRIGGER IT__Check iOS audio triggering issues on actual device~~
+- ~~Add an application icon to load the game (gives us the music trigger too for iOS)~~
