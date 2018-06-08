@@ -1,10 +1,10 @@
 # To dos
 
-- Add radio/checkbox/button for toggling 'mood music' on and off
-- Add a basic ending (let's say just a dialog that says thanks for now)
 - Add proper attempt at arousal tracking
+- Add a basic ending (let's say just a dialog that says thanks for now)
 - Add random/situational phrases to pop up in the text panel
 - Add the concept of speed as a multiplier (or anti-multiplier)
+- Can you bear trying to restyle jQuery version of radio buttons to have them look better?
 
 - ~~Create basic annyang voice commands (2018-04-12 13:54, Thursday)~~
 - ~~Create basic "slide between x and y" instructions randomly generated (2018-04-12 13:35, Thursday)~~
@@ -21,3 +21,4 @@
 - ~~Add sounds from Win 2000~~
 - ~~__INDEED YOU NEED AN EVENT TO TRIGGER IT__Check iOS audio triggering issues on actual device~~
 - ~~Add an application icon to load the game (gives us the music trigger too for iOS)~~
+- ~~Add radio/checkbox/button for toggling 'mood music' on and off~~
