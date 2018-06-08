@@ -1,10 +1,24 @@
 # To dos
 
-- Add proper attempt at arousal tracking
-- Add a basic ending (let's say just a dialog that says thanks for now)
-- Add random/situational phrases to pop up in the text panel
-- Add the concept of speed as a multiplier (or anti-multiplier)
+- Shift arousal tracking to per-stroke, make sure notify is per range-change
+- Add array for strokes-per-range to emphasise higher stroke counts
+- Add array for stroke ranges to emphasise specific ranges
+- Add stroke timing (just frames between correct settings makes enough sense)
+- Add speed requirement (just slow, normal, fast perhaps - or even instead of normal just 'indifferent') and checking (maybe you have some number of 'bad' strokes before it notifies you, reset at each preference change)
+- Add breathing sound fading in to progress (first approximation can just be a straight progress=volume)
+- Add array of text-input requests and correct answers
+- Add array of no-input dialog texts that are rewards for good play? (Bit weird if they interrupt)
+- Add ability to notify player of desired pace and range (e.g. in instruction try 'Set me between 0 and 10 in fast alternation')
+- Add ability to notify player of failure to match pace (e.g. in output), which builds to dialog notification
+- Add ability to notify player of good performance (maybe based on error rate) in output and in dialog
+- Add ending as dialog box (tada, thanks), closing the dialog plays shutdown sound and goes back to desktop
+- Add sound constellation to ending
+- Add slider value twitching to ending
+- Add diminishing of ending
+- Add idea of application needing a cool-down (an hour or so?)
+- Add idea of setting a next date
 - Can you bear trying to restyle jQuery version of radio buttons to have them look better?
+- Make a proper title card for when it's 'loading'
 
 - ~~Create basic annyang voice commands (2018-04-12 13:54, Thursday)~~
 - ~~Create basic "slide between x and y" instructions randomly generated (2018-04-12 13:35, Thursday)~~

@@ -416,3 +416,45 @@ The game isn't finished yet, but the current UI layout now includes a split betw
 I guess that concludes my little tour through the aesthetic history of _It is as if you were making love_ to date. It's not impossible I'll change everything again, but I doubt it - the change to the Windows visuals just feels right and has opened up a particular framing of the design that I find pleasing, funny, and workable. It's a gift that keeps on giving, too - for instance, in thinking about how to integrate sound into the project, the obvious answer is (again as with _It is as if you were doing work_) to use Microsoft system sounds.
 
 There is joy to be found is asking yourself how to best use the Microsoft 'ding' in a sexy way...
+
+---
+
+# Friday, 8 June 2018, 7:12AM
+
+It's Friday morning and so I'm doing my morning writing. Given that I'll most likely devote the majority of my attention to this game today (aside from a workshop I have to go to), I figure the best writing task for the morning would be to look at where I'm at and figure out where this thing goes.
+
+## Where I'm at
+
+At this point I'd hazard to say that the interface for the game is pretty much all established. We have the startup process by clicking an icon. We have a title card thing (placeholder). We have the basic application UI (windows with slider, input, output, progress, music), and we have the modal text input dialogs (which I just realised I still need to test out on mobile to know whether or not they make any sense).
+
+## When can I see you again?
+
+As I was typing the above I drifted into thinking about the UI element and wondered whether it could be amazing to include a 'when can I see you again?' dialog box where you choose a date and time for a next 'date'? It would remember in a cookie and if you went back it would be there waiting for you. If you went early it wouldn't be there (you could click on the icon and it would tell you to hold your horses). If you went late it would refuse to load until maybe you type in that you were sorry or something?
+
+## And now?
+
+The biggest thing that's missing is some attention to the actual interaction of strokes. The obvious things that need to be changed/done are
+
+- Generally longer periods of time on a single stroke range (though mixing in some shorter is good, probably just a random selection from an array is the easiest way to modulate that)
+- Set stroke ranges rather than random (again an array to select) so that we can get more 'suggestive' or erotic ranges like 0 to 10 for example.
+- Arousal per stroke rather than per range, fractional and so the notify sound comes when the range changes and not when you're getting progress
+- Introducing the breathing/close sound when you're at a specific progress point, maybe a fade in relative to the progress after about 50% or so? Or earlier is probably fine too...
+- Having the text input demand actually appear and having a set of phrases/questions (I just thought of 'say my name' which is fun)
+  - Tell me that you love me
+  - Tell me that you need me
+  - Tell me that you want me
+  - Say my name
+- Maybe also text output dialogs too to emphasise, and you just always click 'Okay'? Ha ha. These could be stronger 'That feels so goods', 'Mmmmmmmmmmms' etc.
+  - These could also be used if they don't pay attention to the realtime output about slowing/speeding and thus need to be stopped and told to pay attention (what a confident lover!)
+- An ending! (An orgasm!)
+  - Breathing sound is loud
+  - All the other sounds play randomly or loop
+  - Maybe some light flashing of menu bars or the background (not epileptic though)
+  - Maybe the slider convulses by setting itself to random values
+  - Then it should diminish gradually to a stable state
+  - Then a dialog box thanking the player, maybe with a tada
+  - And then it all vanishes with the shutdown music back to the desktop
+  - (Maybe it asks for another date)
+  - If you click the icon again it's too tired/sated to interact with you again, ala Robert's cooldown for Hurt Me Plenty
+
+Yikes. So put that way it's not a tiny amount of work. But it's good work, important work. It at least _feels_ like the above is the stuff that will bring the game across into being genuinely (or at least more) erotic feeling to interact with. The language is a big thing I think, as are the stroke styles and the idea of being attentive to speed. Though I do wonder whether the speed element will somehow end up being too much? But it's needed. Just have to try it and see what happens really.
