@@ -1,6 +1,5 @@
 # To dos
 
-- Add speed requirement (just slow, normal, fast perhaps - or even instead of normal just 'indifferent') and checking (maybe you have some number of 'bad' strokes before it notifies you, reset at each preference change)
 - Add breathing sound fading in to progress (first approximation can just be a straight progress=volume)
 - Add array of text-input requests and correct answers
 - Add array of no-input dialog texts that are rewards for good play? (Bit weird if they interrupt)
@@ -16,6 +15,8 @@
   - Add idea of application needing a cool-down (an hour or so?)
   - Add idea of setting a next date
 
+- Think about speed in relation to range size (slow on a short range kind of sucks)
+- Think about sound issues on iOS - test whether you can trigger sounds in slide event (guess it's a version of mousemoved?)
 - Can you bear trying to restyle jQuery version of radio buttons to have them look better?
 
 ---
@@ -41,3 +42,4 @@
 - ~~Add stroke timing (just frames between correct settings makes enough sense)~~
 - ~~Shift arousal tracking to per-stroke, make sure notify is per range-change~~
 - ~~Make a proper title card for when it's 'loading'~~
+- ~~Add speed requirement (just slow, normal, fast perhaps - or even instead of normal just 'indifferent') and checking (maybe you have some number of 'bad' strokes before it notifies you, reset at each preference change)~~
