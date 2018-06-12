@@ -1,7 +1,5 @@
 # To dos
 
-- Consider a cooldown after all? Just a simple arousal going down over time, not as a punishment, but as an expressive possibility for the player?
-
 - The ending
   - Add ending as dialog box (tada, thanks), closing the dialog plays shutdown sound and goes back to desktop
   - Add sound constellation to ending
@@ -46,3 +44,4 @@
 - ~~Add array of no-input dialog texts that are rewards for good play? (Bit weird if they interrupt, maybe not?)~~
 - ~~Add ability to notify player of failure to match pace (e.g. in output), which builds to dialog notification~~
 - ~~Add ability to notify player of good performance (maybe based on error rate) in output and in dialog~~
+- ~~Consider a cooldown after all? Just a simple arousal going down over time, not as a punishment, but as an expressive possibility for the player?~~
