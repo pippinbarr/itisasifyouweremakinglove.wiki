@@ -1,11 +1,8 @@
 # To dos
 
-- Add breathing sound fading in to progress (first approximation can just be a straight progress=volume)
-- Add array of text-input requests and correct answers
-- Add array of no-input dialog texts that are rewards for good play? (Bit weird if they interrupt)
-- Add ability to notify player of desired pace and range (e.g. in instruction try 'Set me between 0 and 10 in fast alternation')
 - Add ability to notify player of failure to match pace (e.g. in output), which builds to dialog notification
 - Add ability to notify player of good performance (maybe based on error rate) in output and in dialog
+- Consider a cooldown after all? Just a simple arousal going down over time, not as a punishment, but as an expressive possibility for the player?
 
 - The ending
   - Add ending as dialog box (tada, thanks), closing the dialog plays shutdown sound and goes back to desktop
@@ -15,9 +12,8 @@
   - Add idea of application needing a cool-down (an hour or so?)
   - Add idea of setting a next date
 
-- Think about speed in relation to range size (slow on a short range kind of sucks)
-- Think about sound issues on iOS - test whether you can trigger sounds in slide event (guess it's a version of mousemoved?)
-- Can you bear trying to restyle jQuery version of radio buttons to have them look better?
+- Think about sound issues on iOS - test whether you can trigger sounds in slide event (guess it's maybe a version of mouse-moved?)
+- Can you bear trying to restyle jQuery version of radio buttons to have them look more 'authentic'? (Almost certainly not.)
 
 ---
 
@@ -43,3 +39,9 @@
 - ~~Shift arousal tracking to per-stroke, make sure notify is per range-change~~
 - ~~Make a proper title card for when it's 'loading'~~
 - ~~Add speed requirement (just slow, normal, fast perhaps - or even instead of normal just 'indifferent') and checking (maybe you have some number of 'bad' strokes before it notifies you, reset at each preference change)~~
+- ~~Pretty sure it's possible to have a new range start with the selection you're already on? Bad. Easy fix too.~~
+- ~~Add breathing sound fading in to progress (first approximation can just be a straight progress=volume)~~
+- ~~__HAVING PLAYED MORE I THINK I DISAGREE WITH THIS NOW__ Think about speed in relation to range size (slow on a short range kind of sucks)~~
+- ~~Add ability to notify player of desired pace and range (e.g. in instruction try 'Set me between 0 and 10 in fast alternation')~~
+- ~~Add array of text-input requests and correct answers~~
+- ~~Add array of no-input dialog texts that are rewards for good play? (Bit weird if they interrupt, maybe not?)~~
