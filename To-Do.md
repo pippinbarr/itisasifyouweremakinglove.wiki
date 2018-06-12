@@ -1,7 +1,6 @@
 # To dos
 
-- Add idea of application needing a cool-down (an hour or so?)?
-- Add idea of setting a next date?
+- Add a readme.txt to the desktop that contains diegetic information about the experience
 
 - Work on the language a lot
 - Think about sound issues on iOS - test whether you can trigger sounds in slide event (guess it's maybe a version of mouse-moved?)
@@ -45,3 +44,5 @@
   - ~~Add sound constellation to ending~~
   - ~~Add slider value twitching to ending~~
   - ~~Add diminishing of ending~~
+- ~~__NO__ Add idea of application needing a cool-down (an hour or so?)?~~
+- ~~__NAH__ Add idea of setting a next date?~~

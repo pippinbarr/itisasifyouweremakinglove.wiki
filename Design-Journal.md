@@ -458,3 +458,43 @@ The biggest thing that's missing is some attention to the actual interaction of 
   - If you click the icon again it's too tired/sated to interact with you again, ala Robert's cooldown for Hurt Me Plenty
 
 Yikes. So put that way it's not a tiny amount of work. But it's good work, important work. It at least _feels_ like the above is the stuff that will bring the game across into being genuinely (or at least more) erotic feeling to interact with. The language is a big thing I think, as are the stroke styles and the idea of being attentive to speed. Though I do wonder whether the speed element will somehow end up being too much? But it's needed. Just have to try it and see what happens really.
+
+---
+
+# Tuesday, 12 June 2018, 18:23PM
+
+Okay well, five days later I now have what I suppose is an alpha of the game. It has proper stroke tracking, stroke variations, speed tracking, breathing sounds, text inputs, feedback dialogs, message highlighting, a pretty decent orgasm, and so on. It is as if it were a real videogame made by me.
+
+I'm sitting down to write a few notes on the state of the project here. I think a fair bit of the design thinking behind the various additions is successfully in the commit messages, so I suppose I want to think critically about where it's at right now.
+
+## Language
+
+The big thing that stands out to me at the moment is the tone of the language in the game. Definitely haven't nailed down the right voice or the right relationship between system and player. My writing is kind of trying a bunch of different things to see what sticks. So, for instance, something like "You are very good at this, human lover" feels way off and awkward. It draws too much attention to the falseness of the interaction and is just cringe inducing and unsexy. But something like "I love the way you slide me" feels pretty good I think - it has a vulnerability but maintains the kind of 'neutrality' of interface language/interface verbs. And there are other possibilities in there, including I suppose super neutral interface-only language? Something like "Your use of my slider element is highly successful." But here you pull _all_ the eroticism out and I think it becomes a turn off?
+
+At any rate, the main thing is to try to work out the tone and then rewrite all the pertinent language in the game. It's already in my todos, just wanted to register my feelings about it.
+
+## Orgasm
+
+I really like it! It's pretty well implemented, makes sense to me, and is kind of spectacular. There's a problem, I think, with the pacing of it. I want more of a crescendo followed by a more clearly extended ramp down so that you spend some more time at the bottom of the curve, with just the occasional twitch before it finally finishes. I guess I could hard code a final twitch if I really wanted to. Anyway in terms of signifying the event, it's good.
+
+## Time
+
+When I played it through for Rilla I felt simultaneously like it was too slow and too fast somehow. Like I was boring her, so it should have ended faster, while also it felt like it was over all too soon. The transition from slow to fast felt a little too abrupt, not quite so much time to be playful in there (not that you're allowed to be of course, but still). Not enough time to really dwell in it and sink into the feeling of "I am pleasuring this interface".
+
+## Readme
+
+I think in order to keep with the _Work_ game I do need some kind of diegetic information with the game. I'm thinking a readme.txt on the desktop makes a lot of sense. With a short explanation of the experience in a dialog box. Easy to implement, just need to write the text. That kind of basic worlding is helpful.
+
+## Testing
+
+It's definitely a game that's going to need fairly serious testing to get it just right. It's so reliant on the player's emotional reaction and to them playing along, so trying to make sure that's possible and feels rewarded is going to be really important.
+
+## Cooldowns and dates
+
+Did think seriously about both having a cooldown before you could play again and having the option of setting up a 'date' with the interface when you would come back. I like both those ideas in general, I think they're fun and interesting (and sometimes important) ways to present interaction, but I think in this case it pulls me away from the speculative play line I've been developing for the game. If the game is software created by computers to simulate an erotic experience for the benefit of a human user, then it doesn't make sense to have the cooldown idea because it prevents the human user from perhaps repeating the experience immediately if they find it gratifying. The computer doesn't _need_ a cooldown, obviously - it's a computer, it's software. So it becomes too artificial and isn't really serving a purpose in this context.
+
+Pleasingly, the software is designed as 'software to please a human' but in the form of 'software to be pleased by a human'. Fun trick.
+
+## Here we are then
+
+Overall, this is a pretty solid version of what I'd envisaged I think. It's clearly very different to my original approach with the vibrating pulsing contemporary-looking slider, but I think it's doing what I wanted it to do. I think it _is_ a bit sexy or erotic to bring the interface all the way to orgasm.
