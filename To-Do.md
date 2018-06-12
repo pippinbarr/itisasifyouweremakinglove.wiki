@@ -1,7 +1,7 @@
 # To dos
 
-- Add idea of application needing a cool-down (an hour or so?)
-- Add idea of setting a next date
+- Add idea of application needing a cool-down (an hour or so?)?
+- Add idea of setting a next date?
 
 - Work on the language a lot
 - Think about sound issues on iOS - test whether you can trigger sounds in slide event (guess it's maybe a version of mouse-moved?)
