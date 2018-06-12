@@ -1,12 +1,7 @@
 # To dos
 
-- The ending
-  - Add ending as dialog box (tada, thanks), closing the dialog plays shutdown sound and goes back to desktop
-  - Add sound constellation to ending
-  - Add slider value twitching to ending
-  - Add diminishing of ending
-  - Add idea of application needing a cool-down (an hour or so?)
-  - Add idea of setting a next date
+- Add idea of application needing a cool-down (an hour or so?)
+- Add idea of setting a next date
 
 - Work on the language a lot
 - Think about sound issues on iOS - test whether you can trigger sounds in slide event (guess it's maybe a version of mouse-moved?)
@@ -45,3 +40,8 @@
 - ~~Add ability to notify player of failure to match pace (e.g. in output), which builds to dialog notification~~
 - ~~Add ability to notify player of good performance (maybe based on error rate) in output and in dialog~~
 - ~~Consider a cooldown after all? Just a simple arousal going down over time, not as a punishment, but as an expressive possibility for the player?~~
+- ~~The basic orgasm~~
+  - ~~Add ending as dialog box (tada, thanks), closing the dialog plays shutdown sound and goes back to desktop~~
+  - ~~Add sound constellation to ending~~
+  - ~~Add slider value twitching to ending~~
+  - ~~Add diminishing of ending~~
