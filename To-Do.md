@@ -1,7 +1,5 @@
 # To dos
 
-- Add ability to notify player of failure to match pace (e.g. in output), which builds to dialog notification
-- Add ability to notify player of good performance (maybe based on error rate) in output and in dialog
 - Consider a cooldown after all? Just a simple arousal going down over time, not as a punishment, but as an expressive possibility for the player?
 
 - The ending
@@ -12,6 +10,7 @@
   - Add idea of application needing a cool-down (an hour or so?)
   - Add idea of setting a next date
 
+- Work on the language a lot
 - Think about sound issues on iOS - test whether you can trigger sounds in slide event (guess it's maybe a version of mouse-moved?)
 - Can you bear trying to restyle jQuery version of radio buttons to have them look more 'authentic'? (Almost certainly not.)
 
@@ -45,3 +44,5 @@
 - ~~Add ability to notify player of desired pace and range (e.g. in instruction try 'Set me between 0 and 10 in fast alternation')~~
 - ~~Add array of text-input requests and correct answers~~
 - ~~Add array of no-input dialog texts that are rewards for good play? (Bit weird if they interrupt, maybe not?)~~
+- ~~Add ability to notify player of failure to match pace (e.g. in output), which builds to dialog notification~~
+- ~~Add ability to notify player of good performance (maybe based on error rate) in output and in dialog~~
