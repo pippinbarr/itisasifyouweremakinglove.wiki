@@ -1,7 +1,9 @@
 # To dos
 
+- Speed up the slow? Slow down the fast? (Different values for mobile?)
+- Pips on both sides for mobile? "Handedness" as a UI element to position them? (ha ha, but probably really not enough room in the UI)
 - Work on the language a lot
-- Think about sound issues on iOS - test whether you can trigger sounds in slide event (guess it's maybe a version of mouse-moved?)
+- Think about sound issues on iOS - test when and how you can trigger sounds in slide event (guess it's maybe a version of mouse-moved?)
 - Can you bear trying to restyle jQuery version of radio buttons to have them look more 'authentic'? (Almost certainly not.)
 - Try to deal with the screen size of the iPhone 5/SE (sigh)
 
