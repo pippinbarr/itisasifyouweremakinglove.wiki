@@ -1,11 +1,6 @@
 # To dos
 
-- Speed up the slow? Slow down the fast? (Different values for mobile?)
-- Pips on both sides for mobile? "Handedness" as a UI element to position them? (ha ha, but probably really not enough room in the UI)
-- Work on the language a lot
-- Think about sound issues on iOS - test when and how you can trigger sounds in slide event (guess it's maybe a version of mouse-moved?)
-- Can you bear trying to restyle jQuery version of radio buttons to have them look more 'authentic'? (Almost certainly not.)
-- Try to deal with the screen size of the iPhone 5/SE (sigh)
+- ... pending feedback
 
 ---
 
@@ -48,3 +43,12 @@
 - ~~__NO__ Add idea of application needing a cool-down (an hour or so?)?~~
 - ~~__NAH__ Add idea of setting a next date?~~
 - ~~Add a readme.txt to the desktop that contains diegetic information about the experience~~
+- ~~Speed up the slow? Slow down the fast? (Different values for mobile?)~~
+- ~~__NAH FUCK OFF__ Pips on both sides for mobile? "Handedness" as a UI element to position them? (ha ha, but probably really not enough room in the UI)~~
+- ~~Work on the language a lot~~
+- ~~__YOU KNOW WHAT? NO. IT'S PLAYABLE AS IS I BELIEVE? THOUGH SHOULD DOUBLE-CHECK ON ACTUAL DEVICE SHIT__ Try to deal with the screen size of the iPhone 5/SE (sigh)~~
+- ~~Check how well it renders on my phone~~
+- ~~Consider issue of height of About (even on my iPhone when the full browser UI is visible you can't see the full about, though you can see the full app) - smaller text? less text?~~
+- ~~__NOPE__ Can you bear trying to restyle jQuery version of radio buttons to have them look more 'authentic'? (Almost certainly not.)~~
+- ~~Check actual visibility of UI on iPhone SE (it it too long vertically? How fucked am I on the SE?)~~
+- ~~Think about sound issues on iOS - test when and how you can trigger sounds in slide event (guess it's maybe a version of mouse-moved?)~~
