@@ -1,6 +1,8 @@
 # To dos
 
-- Send to press
+- Create blog post
+- Add to TAG and Speculative Play
+- Send to press etc.
 
 ---
 

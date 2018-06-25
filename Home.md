@@ -1,7 +1,18 @@
-# Pages
+# It is as if you were making love
 
-- [[To Do]]
-- [[Design Journal]]
-- [[Manifesto]]
-- [[Related Work]]
-- [[Press Kit]]
+This is the process documentation wiki for the game _It is as if you were making love_. The process documentation available here is the result of following the [MDMA](http://www.gamesasresearch.com/mdma) (Method for Design Materialisation and Analysis), an approach to game design recoverability that forms the basis of the [Games as Research](http://www.gamesasresearch.com/) project I am part of with [Rilla Khaled](http://www.rillakhaled.com/) and [Jonathan Lessard](https://jonathanlessard.net/).
+
+### [[To Do]]
+The todo list of practical tasks for the project.
+
+### [[Design Journal]]
+A journal that includes high-level reflections on the design and development process, intended to be complementary to the [commit history of the repository](https://github.com/pippinbarr/itisasifyouweremakinglove/commits/master).
+
+### [[Manifesto]]
+A series of attempts to crystallise the meaning and intent of the game in short-form writing.
+
+### [[Related Work]]
+A set of links to games, texts, and other things that are related to this project.
+
+### [[Press Kit]]
+A press kit.
