@@ -1,9 +1,6 @@
 # To dos
 
-- Take screenshots
-- Write the press kit
 - Send to press
-- Pray for rain
 
 ---
 
@@ -58,3 +55,6 @@
 - ~~__DID IT__ Consider removing positive feedback and input dialogs as too distracting~~
 - ~~__THE ABOVE SHOULD ELIMINATE THIS ERROR__ Fix glitch where you can end up with a feedback dialog still visible during the end game, confusing things and creating dual modals (this would be eliminated by the above decision if made)~~
 - ~~__SURE__ Make a trailer~~
+- ~~__NO NEED, IT'S RAINING NOW.__ Pray for rain~~
+- ~~Take screenshots~~
+- ~~Write the press kit~~

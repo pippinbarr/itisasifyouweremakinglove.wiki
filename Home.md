@@ -4,3 +4,4 @@
 - [[Design Journal]]
 - [[Manifesto]]
 - [[Related Work]]
+- [[Press Kit]]

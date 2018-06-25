@@ -2,7 +2,7 @@
 
 #### Unknown. [Sepe's Cumshot](https://www.comdotgame.com/play/sepes-cumshot)
 
-The key inspiration. Incredibly simple Flash game where you masturbate a muscular dude by waving the cursor over his penis. Fascinating for actually managing to create a kind of erotic situation despite being pretty crass.
+Extremely not safe for work porn site. The key inspiration. Incredibly simple Flash game where you masturbate a muscular dude by waving the cursor over his penis. Fascinating for actually managing to create a kind of erotic situation despite being pretty crass.
 
 #### Robert Yang. [Stick Shift](https://radiatoryang.itch.io/stick-shift)
 
