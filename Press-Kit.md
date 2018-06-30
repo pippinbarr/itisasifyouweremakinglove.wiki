@@ -60,6 +60,7 @@ _It is as if you were making love_ is an open source game licensed under a [Crea
 ## Press
 
 - Corbinais, Pierre. [It is as if you were making love](http://oujevipo.fr/general/6945-it-is-as-if-you-were-making-love/). Oujevipo. 29 June 2018.
+- Wilburm, Brock. [It Is As If You Were Making Love is complicated at best](https://www.rockpapershotgun.com/2018/06/30/it-is-as-if-you-were-making-love-is-complicated-at-best/#more-560929). Rock, Paper, Shotgun. 30 June 2018.
 
 ## Additional Links
 
