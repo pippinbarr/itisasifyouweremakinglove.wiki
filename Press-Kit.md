@@ -20,7 +20,7 @@ _Physical intimacy is a thing of the past! Finally! But wait! Why do you feel so
 
 ---
 
-_It is as if you were doing work_ is a game posing as an application from a near future in which humans have lost the interest and will for physical sex with other humans. Whether this is through distaste or for other reasons is not made clear. The application promises to provide humans with the experience of erotically pleasuring someone without the involvement of another human being. The experience is created as you interact with a set of standard user-interface elements styled in the tradition of a classic operating system along the lines of Windows 3.1 or 95. The major input element here is a slider, which is used to sexually please the interface, while other elements such as a text-field, a progress bar, and dialog boxes provide feedback on your success.
+_It is as if you were making love_ is a game posing as an application from a near future in which humans have lost the interest and will for physical sex with other humans. Whether this is through distaste or for other reasons is not made clear. The application promises to provide humans with the experience of erotically pleasuring someone without the involvement of another human being. The experience is created as you interact with a set of standard user-interface elements styled in the tradition of a classic operating system along the lines of Windows 3.1 or 95. The major input element here is a slider, which is used to sexually please the interface, while other elements such as a text-field, a progress bar, and dialog boxes provide feedback on your success.
 
 You will know when you have 'won'.
 
